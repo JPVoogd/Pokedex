@@ -11,6 +11,13 @@
 		907EF05B2A0164FE00BE1838 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF05A2A0164FE00BE1838 /* ContentView.swift */; };
 		907EF05D2A0164FF00BE1838 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 907EF05C2A0164FF00BE1838 /* Assets.xcassets */; };
 		907EF0612A0164FF00BE1838 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 907EF0602A0164FF00BE1838 /* Preview Assets.xcassets */; };
+		907EF06E2A01653A00BE1838 /* pokemon.json in Resources */ = {isa = PBXBuildFile; fileRef = 907EF06D2A01653A00BE1838 /* pokemon.json */; };
+		907EF0702A01655100BE1838 /* PokemonManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF06F2A01655100BE1838 /* PokemonManager.swift */; };
+		907EF0722A01656500BE1838 /* PokemonModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF0712A01656500BE1838 /* PokemonModel.swift */; };
+		907EF0742A01657C00BE1838 /* ViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF0732A01657C00BE1838 /* ViewModel.swift */; };
+		907EF0762A01658C00BE1838 /* Helpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF0752A01658C00BE1838 /* Helpers.swift */; };
+		907EF0782A0165B500BE1838 /* PokemonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF0772A0165B500BE1838 /* PokemonView.swift */; };
+		907EF07A2A0165CA00BE1838 /* PokemonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF0792A0165CA00BE1838 /* PokemonDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -20,6 +27,13 @@
 		907EF05C2A0164FF00BE1838 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		907EF05E2A0164FF00BE1838 /* Pokedex.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Pokedex.entitlements; sourceTree = "<group>"; };
 		907EF0602A0164FF00BE1838 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		907EF06D2A01653A00BE1838 /* pokemon.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = pokemon.json; sourceTree = "<group>"; };
+		907EF06F2A01655100BE1838 /* PokemonManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonManager.swift; sourceTree = "<group>"; };
+		907EF0712A01656500BE1838 /* PokemonModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonModel.swift; sourceTree = "<group>"; };
+		907EF0732A01657C00BE1838 /* ViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModel.swift; sourceTree = "<group>"; };
+		907EF0752A01658C00BE1838 /* Helpers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helpers.swift; sourceTree = "<group>"; };
+		907EF0772A0165B500BE1838 /* PokemonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonView.swift; sourceTree = "<group>"; };
+		907EF0792A0165CA00BE1838 /* PokemonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PokemonDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -53,7 +67,12 @@
 			isa = PBXGroup;
 			children = (
 				907EF0582A0164FE00BE1838 /* PokedexApp.swift */,
-				907EF05A2A0164FE00BE1838 /* ContentView.swift */,
+				907EF0672A01650A00BE1838 /* Helpers */,
+				907EF0682A01650F00BE1838 /* Views */,
+				907EF0692A01651300BE1838 /* ViewModels */,
+				907EF06A2A01651800BE1838 /* Models */,
+				907EF06B2A01651B00BE1838 /* Managers */,
+				907EF06C2A01651E00BE1838 /* Data */,
 				907EF05C2A0164FF00BE1838 /* Assets.xcassets */,
 				907EF05E2A0164FF00BE1838 /* Pokedex.entitlements */,
 				907EF05F2A0164FF00BE1838 /* Preview Content */,
@@ -67,6 +86,56 @@
 				907EF0602A0164FF00BE1838 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		907EF0672A01650A00BE1838 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				907EF0752A01658C00BE1838 /* Helpers.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		907EF0682A01650F00BE1838 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				907EF05A2A0164FE00BE1838 /* ContentView.swift */,
+				907EF0772A0165B500BE1838 /* PokemonView.swift */,
+				907EF0792A0165CA00BE1838 /* PokemonDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		907EF0692A01651300BE1838 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				907EF0732A01657C00BE1838 /* ViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		907EF06A2A01651800BE1838 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				907EF0712A01656500BE1838 /* PokemonModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		907EF06B2A01651B00BE1838 /* Managers */ = {
+			isa = PBXGroup;
+			children = (
+				907EF06F2A01655100BE1838 /* PokemonManager.swift */,
+			);
+			path = Managers;
+			sourceTree = "<group>";
+		};
+		907EF06C2A01651E00BE1838 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				907EF06D2A01653A00BE1838 /* pokemon.json */,
+			);
+			path = Data;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -128,6 +197,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				907EF0612A0164FF00BE1838 /* Preview Assets.xcassets in Resources */,
+				907EF06E2A01653A00BE1838 /* pokemon.json in Resources */,
 				907EF05D2A0164FF00BE1838 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -139,8 +209,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				907EF0742A01657C00BE1838 /* ViewModel.swift in Sources */,
+				907EF07A2A0165CA00BE1838 /* PokemonDetailView.swift in Sources */,
+				907EF0762A01658C00BE1838 /* Helpers.swift in Sources */,
 				907EF05B2A0164FE00BE1838 /* ContentView.swift in Sources */,
+				907EF0702A01655100BE1838 /* PokemonManager.swift in Sources */,
+				907EF0782A0165B500BE1838 /* PokemonView.swift in Sources */,
 				907EF0592A0164FE00BE1838 /* PokedexApp.swift in Sources */,
+				907EF0722A01656500BE1838 /* PokemonModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -277,8 +353,7 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
@@ -287,7 +362,9 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.JPVoogd.Pokedex;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -315,8 +392,7 @@
 				"INFOPLIST_KEY_UILaunchScreen_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
@@ -325,7 +401,9 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.JPVoogd.Pokedex;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
