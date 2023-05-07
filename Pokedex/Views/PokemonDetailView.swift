@@ -9,7 +9,7 @@ import SwiftUI
 
 struct PokemonDetailView: View {
     @EnvironmentObject var vm: ViewModel
-    let pokemon: Pokemon
+    let pokemon: PokemonSummary
 
     var body: some View {
         VStack {
@@ -17,9 +17,12 @@ struct PokemonDetailView: View {
 
             VStack(spacing: 10) {
                 Text("**ID**: \(vm.pokemonDetails?.id ?? 0)")
-                Text("**Weight**: \(vm.formatHW(value: vm.pokemonDetails?.weight ?? 0)) KG")
-                Text("**Height**: \(vm.formatHW(value: vm.pokemonDetails?.height ?? 0)) M")
-
+                Text("**Weight**: \(vm.formatHW(value: vm.pokemonDetails?.weight ?? 0))kg - \(vm.formatKgtoLbs(value: vm.pokemonDetails?.weight ?? 0))lbs")
+                Text("**Height**: \(vm.formatHW(value: vm.pokemonDetails?.height ?? 0))m - \(vm.formatMeterstoFeet(value: vm.pokemonDetails?.weight ?? 0))ft")
+//                Text(vm.pokemonDetails?.types ?? Types)
+//                Text(vm.pokemonDetails?.types ?? nil)
+                Spacer()
+                StatsGroupView(pokemon: PokemonSummary(name: "Bulba", url: "www"))
             }
             .padding()
         }
@@ -31,7 +34,7 @@ struct PokemonDetailView: View {
 
 struct pokemonDetailView_Previews: PreviewProvider {
     static var previews: some View {
-        PokemonDetailView(pokemon: Pokemon.samplePokemon)
+        PokemonDetailView(pokemon: PokemonSummary(name: "bubla", url: "https://www.google.nl"))
             .environmentObject(ViewModel())
     }
 }

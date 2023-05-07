@@ -7,22 +7,55 @@
 
 import Foundation
 
-struct PokemonPage: Codable {
-    let count: Int
-    let next: String
-    let results: [Pokemon]
-}
-
-struct Pokemon: Codable, Identifiable, Equatable {
+struct PokemonSummary: Codable, Equatable, Identifiable {
     let id = UUID()
+
     let name: String
     let url: String
-
-    static var samplePokemon = Pokemon(name: "bulbasaur", url: "https://pokeapi.co/api/v2/pokemon/1/")
 }
 
-struct DetailPokemon: Codable {
+struct PokemonDetails {
+    let name: String
     let id: Int
     let height: Int
     let weight: Int
+    let stats: Stats
+    let types: Types
+
 }
+
+struct Stats {
+    let hp: Int
+    let attack: Int
+    let defense: Int
+    let special_attack: Int
+    let special_defense: Int
+    let speed: Int
+}
+
+enum Types {
+    case single(kind: Kind)
+    case dual(first: Kind, second: Kind)
+}
+
+enum Kind {
+    case normal
+    case fire
+    case water
+    case electric
+    case grass
+    case ice
+    case fighting
+    case poison
+    case ground
+    case flying
+    case psychic
+    case bug
+    case rock
+    case ghost
+    case dragon
+    case dark
+    case steel
+    case fairy
+}
+

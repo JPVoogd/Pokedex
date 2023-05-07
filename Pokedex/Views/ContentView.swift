@@ -26,8 +26,8 @@ struct ContentView: View {
                     }
                 }
                 .animation(.easeInOut(duration: 0.3), value: vm.filteredPokemon.count)
-                .navigationTitle("PokemonUI")
-                .navigationBarTitleDisplayMode(.inline)
+                .navigationTitle("Pokedex")
+                .navigationBarTitleDisplayMode(.automatic)
             }
             .searchable(text: $vm.searchText)
         }
