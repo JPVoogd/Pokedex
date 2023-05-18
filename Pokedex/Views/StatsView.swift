@@ -27,7 +27,7 @@ Spacer()
             ZStack(alignment: .leading) {
                 RoundedRectangle(cornerRadius: 30)
                     .foregroundColor(.gray)
-                    .frame(width: 190, height: 15)
+                    .frame(width: 170, height: 15)
 
                 RoundedRectangle(cornerRadius: 30)
                     .foregroundColor(statColor)
