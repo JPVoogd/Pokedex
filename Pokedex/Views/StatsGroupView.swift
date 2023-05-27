@@ -12,6 +12,7 @@ struct StatsGroupView: View {
     let pokemon: PokemonSummary
 
     var body: some View {
+
         VStack(alignment: .leading, spacing: 10) {
             StatsView(pokemon: pokemon, statName: "HP", statColor: .blue, statValue: vm.pokemonDetails?.stats.hp ?? 0)
             StatsView(pokemon: pokemon, statName: "Attack", statColor: .blue, statValue: vm.pokemonDetails?.stats.attack ?? 0)
@@ -19,9 +20,7 @@ struct StatsGroupView: View {
             StatsView(pokemon: pokemon, statName: "Sp. Attack", statColor: .blue, statValue: vm.pokemonDetails?.stats.special_attack ?? 0)
             StatsView(pokemon: pokemon, statName: "Sp. Defense", statColor: .blue, statValue: vm.pokemonDetails?.stats.special_defense ?? 0)
             StatsView(pokemon: pokemon, statName: "Speed", statColor: .blue, statValue: vm.pokemonDetails?.stats.speed ?? 0)
-//            Group {
-//                StatsView(pokemon: pokemon, statName: "Total", statColor: .cyan, statValue: (vm.pokemonDetails?.stats.hp ?? 0) + (vm.pokemonDetails?.stats.attack ?? 0) + (vm.pokemonDetails?.stats.defense ?? 0) + (vm.pokemonDetails?.stats.special_attack ?? 0) + (vm.pokemonDetails?.stats.special_defense ?? 0) + (vm.pokemonDetails?.stats.speed ?? 0))
-//            }
+            StatsTotalView(pokemon: pokemon, statName: "Total", statColor: .cyan, statValue: vm.pokemonDetails?.stats.total() ?? 0)
         }
     }
 }

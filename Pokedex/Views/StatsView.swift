@@ -31,7 +31,7 @@ Spacer()
 
                 RoundedRectangle(cornerRadius: 30)
                     .foregroundColor(statColor)
-                    .frame(width: statValue <= 100 ? 150 * (CGFloat(statValue) / 100) : 150, height: 15)
+                    .frame(width: statValue <= 150 ? 170 * (CGFloat(statValue) / 150) : 170, height: 15)
             }
 
         }

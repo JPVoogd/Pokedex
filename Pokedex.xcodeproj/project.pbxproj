@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		901A66992A21FFA300599F33 /* StatsTotalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901A66982A21FFA300599F33 /* StatsTotalView.swift */; };
 		9022E7F72A06EA8300542703 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9022E7F62A06EA8300542703 /* StatsView.swift */; };
 		9022E7F92A06EA9100542703 /* StatsGroupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9022E7F82A06EA9100542703 /* StatsGroupView.swift */; };
 		907EF0592A0164FE00BE1838 /* PokedexApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907EF0582A0164FE00BE1838 /* PokedexApp.swift */; };
@@ -23,6 +24,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		901A66982A21FFA300599F33 /* StatsTotalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsTotalView.swift; sourceTree = "<group>"; };
 		9022E7F62A06EA8300542703 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
 		9022E7F82A06EA9100542703 /* StatsGroupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsGroupView.swift; sourceTree = "<group>"; };
 		907EF0552A0164FE00BE1838 /* Pokedex.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pokedex.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -107,6 +109,7 @@
 				907EF0772A0165B500BE1838 /* PokemonView.swift */,
 				907EF0792A0165CA00BE1838 /* PokemonDetailView.swift */,
 				9022E7F62A06EA8300542703 /* StatsView.swift */,
+				901A66982A21FFA300599F33 /* StatsTotalView.swift */,
 				9022E7F82A06EA9100542703 /* StatsGroupView.swift */,
 			);
 			path = Views;
@@ -223,6 +226,7 @@
 				907EF0702A01655100BE1838 /* PokemonManager.swift in Sources */,
 				907EF0782A0165B500BE1838 /* PokemonView.swift in Sources */,
 				907EF0592A0164FE00BE1838 /* PokedexApp.swift in Sources */,
+				901A66992A21FFA300599F33 /* StatsTotalView.swift in Sources */,
 				907EF0722A01656500BE1838 /* PokemonModel.swift in Sources */,
 				9022E7F72A06EA8300542703 /* StatsView.swift in Sources */,
 			);

@@ -31,6 +31,10 @@ struct Stats {
     let special_attack: Int
     let special_defense: Int
     let speed: Int
+
+    func total() -> Int {
+        self.attack + self.hp + self.defense + self.special_attack + self.special_defense + self.speed
+    }
 }
 
 enum Types {
@@ -57,5 +61,9 @@ enum Kind {
     case dark
     case steel
     case fairy
+
+    func name() -> String {
+        "Normal"
+    }
 }
 

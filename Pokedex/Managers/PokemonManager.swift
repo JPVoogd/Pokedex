@@ -27,7 +27,7 @@ class PokemonManager {
                     special_attack: self.findStat(data, "special-attack"),
                     special_defense: self.findStat(data, "special-defense"),
                     speed: self.findStat(data, "speed")),
-                types: Types.single(kind: Kind.grass)
+                types: self.toType(data)
             )
             completion(intern)
             
@@ -40,9 +40,37 @@ class PokemonManager {
         return data.stats.filter { $0.stat.name == name }.first?.base_stat ?? 0
     }
 
-//    private func findType(_ data : PokemonDetailsJson, _ name: Any) -> Any {
-//        return data.types.filter { $0.type.name == Kind }
-//    }
+    private func toType(_ data : PokemonDetailsJson) -> Types {
+        if data.types.count == 1 {
+            return Types.single(kind: toKind(data.types[0]))
+        } else {
+            return Types.dual(first: toKind(data.types[0]), second: toKind(data.types[1]))
+        }
+    }
+
+    private func toKind(_ kindName: PokeTypes) -> Kind {
+        switch kindName.type.name {
+        case "normal": return Kind.normal
+        case "fire": return Kind.fire
+        case "water": return Kind.water
+        case "electric": return Kind.electric
+        case "grass": return Kind.grass
+        case "ice": return Kind.ice
+        case "fighting": return Kind.fighting
+        case "poison": return Kind.poison
+        case "ground": return Kind.ground
+        case "flying": return Kind.flying
+        case "psychic": return Kind.psychic
+        case "bug": return Kind.bug
+        case "rock": return Kind.rock
+        case "ghost": return Kind.ghost
+        case "dragon": return Kind.dragon
+        case "dark": return Kind.dark
+        case "steel": return Kind.steel
+        case "fairy": return Kind.fairy
+        default: return Kind.normal
+        }
+    }
 }
 
 

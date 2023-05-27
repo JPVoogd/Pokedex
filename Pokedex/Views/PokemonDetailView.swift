@@ -41,26 +41,41 @@ struct PokemonDetailView: View {
                     .bold()
 
                 HStack {
-                    ZStack {
-                        Rectangle()
-                            .fill(Color.green)
-                            .frame(width: 78, height: 28)
-                            .cornerRadius(25)
+//                    switch vm.pokemonDetails?.types {
+//                        case Types.single(let kind):
+//                        ZStack {
+//                            Rectangle()
+//                                .fill(Color.green)
+//                                .frame(width: 78, height: 28)
+//                                .cornerRadius(25)
+//
+//                            Text(kind.name())
+//                                .foregroundColor(.white)
+//                                .bold()
+//
+//                        }
+//                    default:
+                        ZStack {
+                            Rectangle()
+                                .fill(Color.green)
+                                .frame(width: 78, height: 28)
+                                .cornerRadius(25)
 
-                        Text("Grass")
-                            .foregroundColor(.white)
-                            .bold()
+                            Text("Grass")
+                                .foregroundColor(.white)
+                                .bold()
 
-                    }
-                    ZStack {
-                        Rectangle()
-                            .fill(Color.purple)
-                            .frame(width: 78, height: 28)
-                            .cornerRadius(25)
+                        }
+                        ZStack {
+                            Rectangle()
+                                .fill(Color.purple)
+                                .frame(width: 78, height: 28)
+                                .cornerRadius(25)
 
-                        Text("Poison")
-                            .foregroundColor(.white)
-                            .bold()
+                            Text("Poison")
+                                .foregroundColor(.white)
+                                .bold()
+//                        }
                     }
                 }
                 VStack(alignment: .leading, spacing: 10) {
